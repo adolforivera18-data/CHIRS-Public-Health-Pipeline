@@ -8,7 +8,7 @@ ACCOUNT_ID = "152125350281"
 BUCKET = "publichealth-project-data-lake-152125350281-us-east-2-an"
 ATHENA_DATABASE = "public_health_db_curated"
 ATHENA_WORKGROUP = "primary"
-ATHENA_OUTPUT = f"s3://{BUCKET}/athena-results/"
+ATHENA_OUTPUT = f"s3://{BUCKET}/athena-results/chirs/"
 
 QUICKSIGHT_DATASET_ID = "b1e5acf1-c401-4f1a-994b-02cc0a56feff"
 
